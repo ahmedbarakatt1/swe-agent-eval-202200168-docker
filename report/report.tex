@@ -6,7 +6,7 @@
 \newcommand{\pct}{\%}
 \begin{document}
 \title{After a Failed Search: A Paired Study of a Local Coding Agent}
-\author{\IEEEauthorblockN{Ahmed Barakat}\IEEEauthorblockA{SW403 --- AI in Modern Software Engineering\\University ID 202200168 $\cdot$ December 2026 $\cdot$ Supplemental experiment}}
+\author{\IEEEauthorblockN{Ahmed Barakat}\IEEEauthorblockA{SW403 --- AI in Modern Software Engineering\\University ID 202200168 $\cdot$ December 2026}}
 \maketitle
 \input{abstract}
 \begin{IEEEkeywords}software repair, agent evaluation, OpenHands, fault localization, reproducibility\end{IEEEkeywords}
@@ -22,7 +22,7 @@ The study asks two questions. \emph{RQ1:} With the same local weights and tool, 
 \subsection{Task selection and controls}
 The benchmark stratum consists of four SWE-bench Lite test instances. The sampler checks the archived parquet SHA-256, sorts all 300 unique instance IDs in ascending order, and samples four without replacement using CPython 3.12.13 and \code{random.Random("202200168")}. Two draws reproduced the same ordered list. An integer seed would define a different experiment. The manifest records the dataset revision, interpreter, digest, prompts and base commits. No failed case was replaced.
 
-The live stratum uses \code{tobymao/sqlglot}, a Python repository with pytest and 9,867 stars in the acquisition record. The four changes merged on December 3--10, 2026. Table~\ref{controls} identifies their corresponding issues. Each live snapshot is the merge's first parent. The prompt is the linked issue, not the PR solution. The controller derives a test-only patch from the merge and checks its hash. The agent sees the existing checkout tests but not the added regression tests. These are purposively chosen changes, not a random sample of the project. The Snowflake issue can also be read as adding dialect support; treating it as a defect in accepted SQL syntax is a scope judgment. Course-sheet registration is not established by GitHub metadata.
+The real-world track uses \code{tobymao/sqlglot}, a Python repository with pytest and 9,867 stars in the acquisition record. The four changes merged on December 3--10, 2026. Table~\ref{controls} identifies their corresponding issues. Each snapshot is the merge's first parent. The prompt is the linked issue, not the PR solution. The controller derives a test-only patch from the merge and checks its hash. The agent sees the existing checkout tests but not the added regression tests. These are purposively chosen changes, not a random sample of the project. The Snowflake issue can also be read as adding dialect support; treating it as a defect in accepted SQL syntax is a scope judgment. No course registration sheet was provided, so the repository choice is documented in the project manifest.
 
 \begin{table}[t]
 \caption{Held-out control checks, never agent scores. Lite entries show target statuses; live entries show the affected pytest file.}

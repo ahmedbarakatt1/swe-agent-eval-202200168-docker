@@ -1,6 +1,10 @@
 # SW403 | Can a failed search be recovered before the turn limit?
 
-Ahmed Barakat · 202200168 · **Completed supplemental experiment, separate from the frozen submission.** The remote `v1.0-submission` at `6de45edd7240c768234d4185061b9d53936709b0` concerns a different Kaggle study. Only course staff can confirm acceptance, registration of SQLGlot and timing. `legacy/` preserves an earlier notebook snapshot and recovery; it is not the tagged tree. Do not combine them. The old Lite draw used an integer seed, the present one a string.
+Ahmed Barakat · 202200168 · SW403, AI in Modern Software Engineering · December 2026
+
+This study tests whether a local OpenHands agent can recover from a failed source search within six turns. It compares two context windows and then evaluates one proxy intervention on the same tasks.
+
+**Real-world track:** [tobymao/sqlglot](https://github.com/tobymao/sqlglot). No course registration sheet was provided. The [repository manifest](manifests/live_repo_manifest.json) records the selected repository, issue prompts, four pull requests, dates and base commits. The recorded claim status reflects the absence of a sheet; no independent verification of exclusivity is asserted.
 
 **[IEEE report](report/report.pdf)** · [Run and verify](paired/REPRODUCE.md) · [All 48 trace readings](results/README.md) · [Failure taxonomy](analysis/failure_taxonomy.csv) · [Metrics](analysis/metrics.csv) · [Paired comparisons](analysis/paired_deltas.csv)
 
@@ -15,6 +19,10 @@ Failed searches accounted for a smaller share of shell commands in the corrected
 The corrected relay sent 33 hints in 13 attempts. Three of its four nonempty patches violated the source policy. The fourth reached pytest but failed collection. [Exploratory recovery analysis](analysis/README.md) separates reaching a relevant file from repairing it. The [offline filename probe](analysis/path_probe.json) was not part of the intervention.
 
 ## What is available
+
+The primary experiment is the **local Docker study** in this report. `legacy/` contains earlier notebook work with a different model, runtime and integer-seeded sample. The local study uses the ID as a string. No historical outcomes enter the local results.
+
+**Version history.** When this candidate was prepared, the public `v1.0-submission` tag pointed to the older Kaggle study (`6de45ed`), not to these results. The original administrative notes in `paired/PROTOCOL.md` and `paired/REPLICATION.md` refer to that earlier snapshot. They are preserved for provenance, not as current submission instructions. The experimental procedures and recorded observations are unchanged.
 
 - [Pre-run protocol](paired/PROTOCOL.md) · [deterministic draw](manifests/sample_benchmark.py) · [Lite issues](manifests/assigned_instances.json) · [SQLGlot issues and PRs](manifests/live_repo_manifest.json).
 - [Direct baseline](paired/results/baseline/) and [first relay run](paired/results/intervention/): 16 first attempts each across 8 tasks and two windows. [Original analysis](paired/analysis/) and [selection record](paired/decision.json). Both scored 0/16. Thirteen baseline cases showed shell errors and no patch; 12 of those involved a failed lookup. Mean steps to successful completion are undefined.
@@ -46,4 +54,4 @@ Windows 11 build 26300, i5-10500H 2.50 GHz, 16,944,734,208 bytes OS-visible RAM,
 | 24,576 | `340a19c54dfc27c4d5d62595d5024bc88f7aa31da350f5f56014998a60f07392` |
 | 32,768 | `d74b904fb4c2f0826f093e6fb1220dbb0e388e02adebacf09201503cd04771f7` |
 
-AI assistance: Hermes with OpenAI Codex for implementation, execution, analysis and writing; Claude assistance for review and documentation; Grok for independent checks; Gemini 4 Neon Extra High for suggestions on recovery measurement and a tracked-path workaround. Local Qwen3 was the evaluated agent. Case readings are AI-assisted, not a claim of personal manual review. The student must verify the work, comply with the current course policy and explain the evidence independently.
+AI assistance: Hermes with OpenAI Codex for implementation, execution, analysis and writing; Claude assistance for review and documentation; Grok for independent checks; Gemini 4 Neon Extra High for suggestions on recovery measurement and a tracked-path workaround. Local Qwen3 was the evaluated agent. The case readings are AI-assisted. Independent student review of each trajectory is still pending in this candidate. The student must verify the classifications and explain the evidence independently.

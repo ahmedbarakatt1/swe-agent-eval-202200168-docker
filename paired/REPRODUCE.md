@@ -1,6 +1,6 @@
 # Reproducing the paired study
 
-There are two different operations: **checking the recorded evidence** (fast, offline) and **running new inference** (requires a dedicated Windows/Docker/GPU environment). Nothing here replaces the original course tag. For hardware, software and model fingerprints see the root [README](../README.md). For the order of decisions read [PROTOCOL](PROTOCOL.md), [the recorded choice](decision.json) and [REPLICATION](REPLICATION.md). Do not mix the Kaggle, Click or synthetic records into these outcomes.
+There are two different operations: **checking the recorded evidence** (fast, offline) and **running new inference** (requires a dedicated Windows/Docker/GPU environment). For hardware, software and model fingerprints see the root [README](../README.md). For the order of decisions read [PROTOCOL](PROTOCOL.md), [the recorded choice](decision.json) and [REPLICATION](REPLICATION.md). The protocols are preserved as written at run time. Do not mix the Kaggle, Click or synthetic records into these outcomes.
 
 ## 1. Verify this release
 
@@ -31,7 +31,7 @@ For independent tests with the pinned inputs and images below, run from the orig
 
 On a separate, idle Windows host use Git Bash with GNU tar, Git, uv, curl, Docker Desktop `desktop-linux`, GPU pass-through and `nvidia-smi`. Reserve port `127.0.0.1:11439` for this study alone. The original 4 GiB GPU was partially offloaded. The headless OpenHands SDK and LiteLLM run on the host, the model in Docker, and agent shell and grader in separate offline Docker sandboxes. No Docker socket or host directory is mounted into either sandbox. Do not run two queues or change models while a queue is live.
 
-From a Git clone of the **supplement** choose a new path, not the checkout containing the observations. Use the following in one shell; stop on any error. Inputs, control bundles and diagnostic receipts are retained. The commands exclude the scored output, derived snapshots and seals so a new run cannot accidentally count old scores.
+From the root of a Git clone containing this study, choose a new path, not the checkout containing the observations. Use the following in one shell; stop on any error. Inputs, control bundles and diagnostic receipts are retained. The commands exclude the scored output, derived snapshots and seals so a new run cannot accidentally count old scores.
 
 ```bash
 set -eo pipefail
