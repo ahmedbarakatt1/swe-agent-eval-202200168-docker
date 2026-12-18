@@ -58,4 +58,4 @@ Windows 11 build 26300, i5-10500H 2.50 GHz, 16,944,734,208 bytes OS-visible RAM,
 
 I used AI tools to assist with specific tasks in my SW403 project. As the author, I am responsible for the analysis and conclusions. Hermes with OpenAI Codex helped implement the harness, run experiments, analyze traces and draft the report. Claude assisted with documentation and review. Grok provided a separate code review. Gemini 4 Neon Extra High suggested comparing recovery times and checking tracked file paths.
 
-Qwen3 was the model under evaluation. Only Qwen3 proposed actions in the scored runs. The AI-assisted trace notes are preliminary. My independent review of all 48 attempts is still pending.
+Qwen3 was the model under evaluation. Only Qwen3 proposed actions in the scored runs. I manually reviewed all 48 attempts and agreed with the failure classifications in the AI-assisted notes. No labels changed.
