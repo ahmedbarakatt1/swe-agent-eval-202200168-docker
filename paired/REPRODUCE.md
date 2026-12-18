@@ -1,5 +1,7 @@
 # Reproducing the paired study
 
+I used [AI tools](../README.md#ai-assistance) to help implement the harness, run the experiments and interpret the logs. Qwen3 was the only model that proposed actions in the scored runs. The offline checks below do not call a model.
+
 There are two different operations: **checking the recorded evidence** (fast, offline) and **running new inference** (requires a dedicated Windows/Docker/GPU environment). For hardware, software and model fingerprints see the root [README](../README.md). For the order of decisions read [PROTOCOL](PROTOCOL.md), [the recorded choice](decision.json) and [REPLICATION](REPLICATION.md). The protocols are preserved as written at run time. Do not mix the Kaggle, Click or synthetic records into these outcomes.
 
 ## 1. Verify this release

@@ -54,4 +54,8 @@ Windows 11 build 26300, i5-10500H 2.50 GHz, 16,944,734,208 bytes OS-visible RAM,
 | 24,576 | `340a19c54dfc27c4d5d62595d5024bc88f7aa31da350f5f56014998a60f07392` |
 | 32,768 | `d74b904fb4c2f0826f093e6fb1220dbb0e388e02adebacf09201503cd04771f7` |
 
-AI assistance: Hermes with OpenAI Codex for implementation, execution, analysis and writing; Claude assistance for review and documentation; Grok for independent checks; Gemini 4 Neon Extra High for suggestions on recovery measurement and a tracked-path workaround. Local Qwen3 was the evaluated agent. The case readings are AI-assisted. Independent student review of each trajectory is still pending in this candidate. The student must verify the classifications and explain the evidence independently.
+## AI assistance
+
+I used AI tools to assist with specific tasks in my SW403 project. As the author, I am responsible for the analysis and conclusions. Hermes with OpenAI Codex helped implement the harness, run experiments, analyze traces and draft the report. Claude assisted with documentation and review. Grok provided a separate code review. Gemini 4 Neon Extra High suggested comparing recovery times and checking tracked file paths.
+
+Qwen3 was the model under evaluation. Only Qwen3 proposed actions in the scored runs. The AI-assisted trace notes are preliminary. My independent review of all 48 attempts is still pending.

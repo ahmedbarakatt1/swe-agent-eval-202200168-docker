@@ -1,5 +1,7 @@
 # One Track B intervention: feedback after an unsuccessful source lookup
 
+I used [AI tools](../README.md#ai-assistance) to help with implementation and code review. During the experiment, the relay used a fixed rule to decide when to append a predefined hint. Only Qwen3 proposed actions.
+
 The source files here are byte copies checked against the modules imported by the runner under `paired/`. [Decision and hashes](../paired/decision.json) · [original protocol](../paired/PROTOCOL.md) · [correction design](../paired/REPLICATION.md).
 
 1. The baseline had 13/16 unmodified trees with an error observation and no literal command repetition taking precedence. Twelve of those 13 included a failed lookup. This identifies a possible intervention point, not proof of causation. A grep miss is a legitimate result in some searches.
