@@ -2,7 +2,7 @@
 
 From the repository root run `python -B -X utf8 analysis/parse_trajectories.py --check`. Only the standard library is needed. `--write` regenerates the six derived outputs from verified originals, not the raw results. `--seal` was used once at release, refuses an existing file, and is **not** a repair command. Compare files against the credited Git revision; a local digest list is an integrity check, not a trusted timestamp.
 
-The entry point calls [study.py](../paired/study.py). [validate.py](../paired/validate.py) audits the first two arms; [replicate.py](../paired/replicate.py) adds the corrected arm. [layout.py](layout.py) verifies the rubric-facing copies. `paired/analysis/` is the earlier 32-episode snapshot; `paired/baseline-audit/` predates that. `legacy/` and the unscored diagnostics and controls are not included in the experimental denominators.
+The entry point calls [study.py](../paired/study.py). [validate.py](../paired/validate.py) audits the first two arms; [replicate.py](../paired/replicate.py) adds the corrected arm. [layout.py](layout.py) verifies the rubric-facing copies. `paired/analysis/` is the earlier 32-episode snapshot; `paired/baseline-audit/` predates that. The [separate Kaggle study](https://github.com/ahmedbarakatt1/swe-agent-eval-202200168/tree/6de45edd7240c768234d4185061b9d53936709b0), unscored diagnostics and controls do not count toward the experimental totals.
 
 | File | Interpretation |
 |---|---|

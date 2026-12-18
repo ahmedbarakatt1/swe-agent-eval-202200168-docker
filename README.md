@@ -20,9 +20,9 @@ The corrected relay sent 33 hints in 13 attempts. Three of its four nonempty pat
 
 ## What is available
 
-The primary experiment is the **local Docker study** in this report. `legacy/` contains earlier notebook work with a different model, runtime and integer-seeded sample. The local study uses the ID as a string. No historical outcomes enter the local results.
+This repository contains the **local Docker study**. The [Kaggle study](https://github.com/ahmedbarakatt1/swe-agent-eval-202200168/tree/6de45edd7240c768234d4185061b9d53936709b0) used a different model, a process runtime and an integer seed. The Docker study uses the university ID as a string. No Kaggle results enter the Docker comparison.
 
-**Version history.** When this candidate was prepared, the public `v1.0-submission` tag pointed to the older Kaggle study (`6de45ed`), not to these results. The original administrative notes in `paired/PROTOCOL.md` and `paired/REPLICATION.md` refer to that earlier snapshot. They are preserved for provenance, not as current submission instructions. The experimental procedures and recorded observations are unchanged.
+**Version history.** The two studies share earlier Git history. The `v1.0-submission` tag mentioned in the original administrative notes belongs to the [Kaggle repository](https://github.com/ahmedbarakatt1/swe-agent-eval-202200168/tree/v1.0-submission). The Docker report, raw results and sealed evidence are unchanged from [ea65a36](https://github.com/ahmedbarakatt1/swe-agent-eval-202200168-docker/commit/ea65a3690904f1621ab005e07b27591d824f698c).
 
 - [Pre-run protocol](paired/PROTOCOL.md) · [deterministic draw](manifests/sample_benchmark.py) · [Lite issues](manifests/assigned_instances.json) · [SQLGlot issues and PRs](manifests/live_repo_manifest.json).
 - [Direct baseline](paired/results/baseline/) and [first relay run](paired/results/intervention/): 16 first attempts each across 8 tasks and two windows. [Original analysis](paired/analysis/) and [selection record](paired/decision.json). Both scored 0/16. Thirteen baseline cases showed shell errors and no patch; 12 of those involved a failed lookup. Mean steps to successful completion are undefined.

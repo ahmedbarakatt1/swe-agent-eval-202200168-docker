@@ -5,7 +5,7 @@ In both original baseline contexts (24576 and 32768), the first `git grep` for `
 Evidence: `paired/results/baseline/<context>/sqlglot-9591/events.jsonl`, action/observation lines 3–4 in both contexts and 11–12 in 32768. The probe pairs IDs, validates these simple searches as data and never runs logged commands. Set `SW403_CACHE` to the directory containing the bare `sqlglot.git` mirror if different from the example below. [Gemini 4 Neon Extra High](../README.md#ai-assistance) helped identify an alternative: check the path against tracked files. The probe tests this idea using a conservative suffix match. It does not make fuzzy substitutions or change the initial prompt. It verifies `paired/live_repo_manifest.json`'s base against the pinned commit below. Git lists names only, equivalent here to tracked paths in a pristine checkout.
 
 ```bash
-cd D:/SW403-paired
+cd D:/swe-agent-eval-202200168-docker
 git --no-replace-objects --no-lazy-fetch --git-dir=D:/SW403-lab/inputs/sqlglot.git ls-tree -r --name-only e56e68afc9ea2277a43e6a00f3810be4d70183eb -- sqlglot/sql/parsers/snowflake.py sqlglot/parsers/snowflake.py sqlglot/dialects/snowflake.py
 D:/SW403-lab/.venv/Scripts/python.exe -B -X utf8 analysis/test_path_probe.py -v
 D:/SW403-lab/.venv/Scripts/python.exe -B -X utf8 analysis/path_probe.py --write
